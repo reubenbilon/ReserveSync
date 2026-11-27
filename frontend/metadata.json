@@ -1,0 +1,6 @@
+{
+  "name": "ReserveSync — Multi-Tenant Clinic Scheduling Engine",
+  "description": "Dual-environment clinic appointment scheduling platform featuring a consumer-facing Patient Care & AI Triage Booking App (App 1) and an enterprise Internal Clinic Admin Portal (App 2).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
